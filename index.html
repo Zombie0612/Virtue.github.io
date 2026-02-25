@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtue Travel Agency</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f9f9f9;
+        }
+
+        /* Navbar */
+        nav {
+            background: #0056b3;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            text-shadow: 0px 0px 15px #000;
+        }
+
+        .hero p {
+            margin-top: -10px;
+            font-size: 20px;
+            text-shadow: 0px 0px 10px #000;
+        }
+
+        .hero button {
+            margin-top: 20px;
+            padding: 12px 28px;
+            background: #ffcc00;
+            border: none;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 50px 40px;
+            text-align: center;
+        }
+
+        .services h2 {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        .service-box {
+            display: flex;
+            justify-content: center;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .service {
+            width: 280px;
+            margin: 20px;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Destinations */
+        .destinations {
+            padding: 50px 40px;
+            background: #eef5ff;
+            text-align: center;
+        }
+
+        .destinations h2 {
+            font-size: 35px;
+        }
+
+        .dest-grid {
+            display: flex;
+            justify-content: center;
+            margin-top: 40px;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .dest-card {
+            width: 300px;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+
+        .dest-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .dest-card h3 {
+            padding: 15px;
+        }
+
+        /* Footer */
+        footer {
+            background: #003d80;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>Virtue Travels</h2>
+        <div>
+            <a href="#">Home</a>
+            <a href="#">Packages</a>
+            <a href="#">Destinations</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div>
+            <h1>Explore The World With Virtue</h1>
+            <p>Your journey begins with us.</p>
+            <button>Book Your Trip</button>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <h2>Our Services</h2>
+        <div class="service-box">
+
+            <div class="service">
+                <h3>Custom Packages</h3>
+                <p>Tailor-made itineraries crafted for your dream vacation.</p>
+            </div>
+
+            <div class="service">
+                <h3>Flight & Hotel Deals</h3>
+                <p>Exclusive discounts on worldwide flights & stays.</p>
+            </div>
+
+            <div class="service">
+                <h3>24/7 Travel Support</h3>
+                <p>Your safety & comfort is our top priority throughout the journey.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Popular Destinations -->
+    <section class="destinations">
+        <h2>Popular Destinations</h2>
+        <div class="dest-grid">
+
+            <div class="dest-card">
+                <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" alt="">
+                <h3>Paris, France</h3>
+            </div>
+
+            <div class="dest-card">
+                <img src="https://images.unsplash.com/photo-1526481280695-3c720685208b" alt="">
+                <h3>Maldives</h3>
+            </div>
+
+            <div class="dest-card">
+                <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff" alt="">
+                <h3>Bali, Indonesia</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Virtue Travel Agency</p>
+        <p>Email: support@virtuetravels.com | Phone: +91 98765 43210</p>
+        <p>© 2026 Virtue Travels — All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
